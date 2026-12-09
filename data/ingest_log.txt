@@ -1,4 +1,4 @@
-Ingest run 2026-12-08T05:34:09+00:00
+Ingest run 2026-12-09T02:21:12+00:00
   universe: 236
   refreshed: 236
   stale-kept (failed today, kept previous row): 0 []
